@@ -1,8 +1,8 @@
 # El Wordle de La Competencia
 
-Juego de palabras de 5 letras en español, con temática de pizzería.
+Juego de palabras de 5, 6 o 7 letras en español, con temática de pizzería.
 
 - `index.html`: el juego.
-- `palabras.js`: las palabras. `DIA` son las soluciones del día, `MAS` se añaden en Sin límite, `CARTA` son las de pizzería y `DIC` es el diccionario de palabras aceptadas.
+- `palabras.js`, `palabras6.js` y `palabras7.js`: las palabras de cada longitud. Llevan las soluciones del día, los plurales que se añaden en Sin límite, las de la carta y el diccionario de palabras aceptadas.
 
 Diccionario basado en [an-array-of-spanish-words](https://www.npmjs.com/package/an-array-of-spanish-words) (licencia MIT).
